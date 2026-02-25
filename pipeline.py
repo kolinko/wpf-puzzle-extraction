@@ -14,7 +14,7 @@ import re
 import requests
 from grid_detect import detect_grids, crude_map_to_text
 
-GEMINI_API_KEY = "AIzaSyC6CdJvTX5YnVyUKVFKzVKwJHF3vFPx-18"
+GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", "")
 GEMINI_MODEL = "gemini-2.5-flash"
 GEMINI_URL = f"https://generativelanguage.googleapis.com/v1beta/models/{GEMINI_MODEL}:generateContent"
 
@@ -380,11 +380,74 @@ def process_page(img_path, output_dir):
 
 
 def main():
+    import argparse
+
+    parser = argparse.ArgumentParser(description='WPF Puzzle extraction pipeline')
+    parser.add_argument('pages', nargs='*', help='Page image files to process')
+    parser.add_argument('--brain', action='store_true',
+                        help='Use Claude Opus brain for puzzle-specific prompts + validation')
+    parser.add_argument('--no-validate', action='store_true',
+                        help='Skip Claude validation step (only with --brain)')
+    parser.add_argument('--solutions', action='store_true',
+                        help='Process solution pages (fullpage_s*.png)')
+
+    args = parser.parse_args()
+
     output_dir = 'output'
     os.makedirs(output_dir, exist_ok=True)
 
-    if len(sys.argv) > 1:
-        pages = sys.argv[1:]
+    # Solution page processing
+    if args.solutions:
+        from solution_extract import process_solution_page
+        sol_pages = args.pages or sorted([
+            f for f in os.listdir('.')
+            if f.startswith('fullpage_s') and f.endswith('.png')
+            and '_' not in f[10:]
+        ])
+        print(f"Processing {len(sol_pages)} solution pages: {sol_pages}")
+        for page in sol_pages:
+            if not os.path.exists(page):
+                print(f"  WARNING: {page} not found")
+                continue
+            process_solution_page(page, output_dir)
+        return
+
+    # Brain-enhanced pipeline
+    if args.brain:
+        from puzzle_brain import process_page_with_brain
+        pages = args.pages or sorted([
+            f for f in os.listdir('.')
+            if f.startswith('fullpage_p') and f.endswith('.png')
+            and '_' not in f[10:]
+        ])
+        print(f"Brain mode: processing {len(pages)} pages: {pages}")
+        results = []
+        for page in pages:
+            if not os.path.exists(page):
+                print(f"  WARNING: {page} not found")
+                continue
+            try:
+                result = process_page_with_brain(
+                    page, output_dir, validate=not args.no_validate)
+                if result:
+                    results.append(result)
+            except Exception as e:
+                print(f"  ERROR processing {page}: {e}")
+                import traceback
+                traceback.print_exc()
+            if page != pages[-1]:
+                time.sleep(1)
+
+        print(f"\n{'=' * 60}")
+        print(f"Brain mode done! Processed {len(results)}/{len(pages)} pages.")
+        for r in results:
+            grids_str = ", ".join(f"{g['rows']}x{g['cols']}" for g in r['grids'])
+            print(f"  {r['name']}: {r['txt_path']} (grids: {grids_str})")
+        return
+
+    # Original generic pipeline
+    if args.pages:
+        pages = args.pages
     else:
         pages = sorted(
             [f for f in os.listdir('.') if f.startswith('fullpage_p') and f.endswith('.png') and '_' not in f[10:]],
