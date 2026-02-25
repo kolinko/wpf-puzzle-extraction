@@ -1,0 +1,26 @@
+Page: fullpage_p3
+Source: fullpage_p3.png
+
+============================================================
+4-5. Skyscrapers [Skyscrapers]
+Notes: For row clues, the first value is the left clue, the second is the right clue. For column clues, the first value is the top clue, the second is the bottom clue. Missing clues are omitted from the list.
+Grid: 6x6
+
+        5   3   3   3         
+
+  4,2   .   .   .   .   .   . 
+  4,2   .   .   .   .   .   . 
+  4,2   .   .   .   .   .   . 
+        .   .   .   .   .   . 
+        .   .   .   .   .   . 
+        .   .   .  3    .   . 
+
+============================================================
+4-5. Skyscrapers [Skyscrapers]
+Notes: Clues are provided for both sides of each row and column (left/right for rows, top/bottom for columns).
+Grid: 1x1
+
+        2 
+        3 
+
+  2,3   . 

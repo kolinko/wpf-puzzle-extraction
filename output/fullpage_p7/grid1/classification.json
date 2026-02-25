@@ -1,0 +1,24 @@
+{
+  "description": "Main puzzle grid for Meandering Words, showing region boundaries.",
+  "puzzles": [
+    {
+      "name": "12. Meandering Words",
+      "type": "Meandering Words",
+      "grid_bounds": [
+        0,
+        0,
+        3,
+        4
+      ],
+      "grid_size": [
+        4,
+        5
+      ],
+      "cells": {},
+      "row_clues": {},
+      "col_clues": {},
+      "answer_row_numbers": [],
+      "notes": "The grid is divided into distinct regions by thick black lines. These lines serve as boundaries between cells, not as content within the cells themselves. The puzzle requires placing letters into these cells. The regions are defined as follows:\n- Region 1: Cells (0,0), (0,1)\n- Region 2: Cells (0,2), (0,3), (0,4), (1,4)\n- Region 3: Cells (1,0), (1,1)\n- Region 4: Cells (1,2), (1,3)\n- Region 5: Cells (2,0), (2,1), (2,2), (2,3), (2,4), (3,0), (3,1), (3,2), (3,3), (3,4)"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "description": "A main puzzle grid with row and column clues.",
+  "puzzles": [
+    {
+      "name": "1. Battleships",
+      "type": "Battleships",
+      "grid_bounds": [
+        0,
+        0,
+        9,
+        9
+      ],
+      "grid_size": [
+        10,
+        10
+      ],
+      "cells": {
+        "2,8": "water",
+        "3,8": "water",
+        "4,9": "water"
+      },
+      "row_clues": {
+        "0": [
+          5
+        ],
+        "1": [
+          5
+        ],
+        "2": [
+          2
+        ],
+        "3": [
+          2
+        ],
+        "4": [
+          2
+        ],
+        "5": [
+          2
+        ],
+        "6": [
+          3
+        ],
+        "7": [
+          3
+        ],
+        "8": [
+          3
+        ],
+        "9": [
+          3
+        ]
+      },
+      "col_clues": {
+        "0": [
+          1
+        ],
+        "1": [
+          5
+        ],
+        "2": [
+          5
+        ],
+        "3": [
+          4
+        ],
+        "4": [
+          5
+        ],
+        "5": [
+          6
+        ],
+        "6": [
+          7
+        ],
+        "7": [
+          8
+        ],
+        "8": [
+          9
+        ],
+        "9": [
+          0
+        ]
+      },
+      "answer_row_numbers": [],
+      "notes": "Pre-filled water cells are given."
+    }
+  ]
+}

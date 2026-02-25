@@ -1,0 +1,52 @@
+{
+  "description": "A main puzzle grid for Skyscrapers.",
+  "puzzles": [
+    {
+      "name": "4-5. Skyscrapers",
+      "type": "Skyscrapers",
+      "grid_bounds": [
+        0,
+        0,
+        5,
+        5
+      ],
+      "grid_size": [
+        6,
+        6
+      ],
+      "cells": {
+        "5,3": "3"
+      },
+      "row_clues": {
+        "0": [
+          "4",
+          "2"
+        ],
+        "1": [
+          "4",
+          "2"
+        ],
+        "2": [
+          "4",
+          "2"
+        ]
+      },
+      "col_clues": {
+        "0": [
+          "5"
+        ],
+        "1": [
+          "3"
+        ],
+        "2": [
+          "3"
+        ],
+        "3": [
+          "3"
+        ]
+      },
+      "answer_row_numbers": [],
+      "notes": "For row clues, the first value is the left clue, the second is the right clue. For column clues, the first value is the top clue, the second is the bottom clue. Missing clues are omitted from the list."
+    }
+  ]
+}

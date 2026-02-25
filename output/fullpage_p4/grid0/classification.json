@@ -1,0 +1,41 @@
+{
+  "description": "This grid region contains a main puzzle grid for puzzle 7.",
+  "puzzles": [
+    {
+      "name": "7. Tapa (Island Sizes)",
+      "type": "Tapa (Island Sizes)",
+      "grid_bounds": [
+        0,
+        0,
+        9,
+        9
+      ],
+      "grid_size": [
+        10,
+        10
+      ],
+      "cells": {
+        "1,0": "3",
+        "1,6": "4",
+        "1,8": "4",
+        "2,0": "3",
+        "2,4": "2,2",
+        "2,7": "4",
+        "3,0": "3",
+        "3,3": "2,2",
+        "4,4": "2,2",
+        "5,1": "2,3",
+        "6,2": "2,3",
+        "6,7": "1,3",
+        "7,3": "2,3",
+        "7,8": "1,3",
+        "8,7": "1,3",
+        "9,7": "1,3"
+      },
+      "row_clues": {},
+      "col_clues": {},
+      "answer_row_numbers": [],
+      "notes": "The numbers '1,2,3,4,5,6,7,8,9' displayed above the grid in the original image are likely column labels for the answer format, not row numbers or clues."
+    }
+  ]
+}

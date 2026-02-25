@@ -1,0 +1,49 @@
+{
+  "description": "A main puzzle grid for Dominion.",
+  "puzzles": [
+    {
+      "name": "10. Dominion",
+      "type": "Dominion",
+      "grid_bounds": [
+        0,
+        0,
+        9,
+        9
+      ],
+      "grid_size": [
+        10,
+        10
+      ],
+      "cells": {
+        "0,0": "letter:A",
+        "0,5": "letter:B",
+        "0,9": "letter:C",
+        "1,1": "letter:A",
+        "1,6": "letter:B",
+        "1,8": "letter:C",
+        "2,2": "letter:A",
+        "2,5": "letter:B",
+        "2,9": "letter:C",
+        "3,7": "letter:E",
+        "4,1": "letter:D",
+        "4,3": "letter:D",
+        "4,6": "letter:E",
+        "5,2": "letter:D",
+        "5,7": "letter:E",
+        "6,4": "letter:F",
+        "7,1": "letter:G",
+        "7,5": "letter:F",
+        "8,0": "letter:G",
+        "8,4": "letter:F",
+        "8,7": "letter:H",
+        "9,1": "letter:G",
+        "9,6": "letter:H",
+        "9,8": "letter:H"
+      },
+      "row_clues": {},
+      "col_clues": {},
+      "answer_row_numbers": [],
+      "notes": ""
+    }
+  ]
+}

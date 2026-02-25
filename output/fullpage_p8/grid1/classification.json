@@ -1,0 +1,34 @@
+{
+  "description": "This grid region contains a main puzzle grid for puzzle 14b, which is a Ripple Effect puzzle.",
+  "puzzles": [
+    {
+      "name": "14b. Ripple Effect",
+      "type": "Ripple Effect",
+      "grid_bounds": [
+        0,
+        0,
+        7,
+        7
+      ],
+      "grid_size": [
+        8,
+        8
+      ],
+      "cells": {
+        "0,0": "N:3",
+        "1,1": "N:3",
+        "2,2": "N:3",
+        "3,4": "N:4",
+        "4,3": "N:4",
+        "5,2": "N:4",
+        "5,5": "N:2",
+        "6,6": "N:2",
+        "7,7": "N:2"
+      },
+      "row_clues": {},
+      "col_clues": {},
+      "answer_row_numbers": [],
+      "notes": "The grid has thick borders defining regions, which are crucial for Ripple Effect rules, but these borders are not explicitly encoded in the cell content."
+    }
+  ]
+}

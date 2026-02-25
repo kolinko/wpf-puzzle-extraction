@@ -1,0 +1,40 @@
+{
+  "description": "A main puzzle grid for Scrabble, problem 13.",
+  "puzzles": [
+    {
+      "name": "13. Scrabble",
+      "type": "Scrabble",
+      "grid_bounds": [
+        0,
+        0,
+        10,
+        13
+      ],
+      "grid_size": [
+        11,
+        14
+      ],
+      "cells": {
+        "0,1": "letter:A",
+        "0,5": "letter:D",
+        "0,6": "letter:A",
+        "0,8": "letter:D",
+        "0,10": "letter:L",
+        "0,11": "letter:L",
+        "3,2": "letter:L",
+        "3,3": "letter:L",
+        "4,2": "letter:L",
+        "5,6": "letter:N",
+        "5,7": "letter:N",
+        "6,6": "letter:N",
+        "7,10": "letter:T",
+        "7,11": "letter:T",
+        "8,10": "letter:T"
+      },
+      "row_clues": {},
+      "col_clues": {},
+      "answer_row_numbers": [],
+      "notes": "Words to be placed in the grid: ADANA, CARLSBAD, CHARLOTTE, CHENNAI, COMO, DALLAS, EGER, GRENOBLE, HANNOVER, IZUMO, LILLE, RIODEJANEIRO, SEATTLE, VADUZ, VALPARAISO."
+    }
+  ]
+}

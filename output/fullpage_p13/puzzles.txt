@@ -1,0 +1,18 @@
+Page: fullpage_p13
+Source: fullpage_p13.png
+
+============================================================
+22. Sashigane [Sashigane]
+Notes: The L-shaped outlines visible in the grid represent the regions to be formed, not initial cell clues. Only the numbers in circles are considered given cell content (pivot cells).
+Grid: 10x10
+
+        .   .   .  6    .   .   .   .   .   . 
+        .   .   .   .  6    .   .   .   .   . 
+        .   .   .   .   .  6    .   .   .   . 
+        .   .   .   .   .   .   .   .   .   . 
+        .   .   .   .   .   .   .   .   .   . 
+        .   .   .   .   .   .   .   .  4    . 
+        .   .   .   .   .   .   .  4    .   . 
+        .   .   .   .   .   .  4    .   .   . 
+        .   .   .   .   .   .   .   .   .   . 
+        .   .   .   .   .   .   .   .   .   . 

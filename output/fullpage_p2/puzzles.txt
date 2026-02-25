@@ -1,0 +1,29 @@
+Page: fullpage_p2
+Source: fullpage_p2.png
+
+============================================================
+2. Easy As [Easy As]
+Notes: For 'col_clues', the list contains the top clue followed by the bottom clue. For 'row_clues', the list contains the left clue followed by the right clue. Empty strings "" denote missing clues for a particular direction.
+Grid: 6x6
+
+        A   A   A   B   B   B 
+        B   B   B             
+
+   ,C   .   .   .   .   .   . 
+   ,C   .   .   .   .   .   . 
+   ,C   .   .   .   .   .   . 
+   B,   .   .   .   .   .   . 
+   B,   .   .  x    .  x    . 
+   B,   .   .   .  x    .   . 
+
+============================================================
+3. Shikaku [Shikaku]
+Notes: Dots in cells are for answer entry, not part of the initial clues.
+Grid: 6x7
+
+        o    6    o    o    o   10    o  
+        6    6    o    4    4   10   10  
+        o    o    o    o    4    o   10  
+        o    8    o    2    2    o    o  
+        8    o    o    6    2    o    4  
+        o    o    o    6    6    o    4  

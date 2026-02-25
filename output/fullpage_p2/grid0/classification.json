@@ -1,0 +1,78 @@
+{
+  "description": "This grid region contains the main puzzle grid for '2. Easy As', including pre-filled 'x' marks and external letter clues.",
+  "puzzles": [
+    {
+      "name": "2. Easy As",
+      "type": "Easy As",
+      "grid_bounds": [
+        0,
+        0,
+        5,
+        5
+      ],
+      "grid_size": [
+        6,
+        6
+      ],
+      "cells": {
+        "4,2": "x",
+        "4,4": "x",
+        "5,3": "x"
+      },
+      "row_clues": {
+        "0": [
+          "",
+          "C"
+        ],
+        "1": [
+          "",
+          "C"
+        ],
+        "2": [
+          "",
+          "C"
+        ],
+        "3": [
+          "B",
+          ""
+        ],
+        "4": [
+          "B",
+          ""
+        ],
+        "5": [
+          "B",
+          ""
+        ]
+      },
+      "col_clues": {
+        "0": [
+          "A",
+          "B"
+        ],
+        "1": [
+          "A",
+          "B"
+        ],
+        "2": [
+          "A",
+          "B"
+        ],
+        "3": [
+          "B",
+          ""
+        ],
+        "4": [
+          "B",
+          ""
+        ],
+        "5": [
+          "B",
+          ""
+        ]
+      },
+      "answer_row_numbers": [],
+      "notes": "For 'col_clues', the list contains the top clue followed by the bottom clue. For 'row_clues', the list contains the left clue followed by the right clue. Empty strings \"\" denote missing clues for a particular direction."
+    }
+  ]
+}

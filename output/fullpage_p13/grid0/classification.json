@@ -1,0 +1,31 @@
+{
+  "description": "Main puzzle grid for Sashigane.",
+  "puzzles": [
+    {
+      "name": "22. Sashigane",
+      "type": "Sashigane",
+      "grid_bounds": [
+        0,
+        0,
+        9,
+        9
+      ],
+      "grid_size": [
+        10,
+        10
+      ],
+      "cells": {
+        "0,3": "N:6",
+        "1,4": "N:6",
+        "2,5": "N:6",
+        "5,8": "N:4",
+        "6,7": "N:4",
+        "7,6": "N:4"
+      },
+      "row_clues": {},
+      "col_clues": {},
+      "answer_row_numbers": [],
+      "notes": "The L-shaped outlines visible in the grid represent the regions to be formed, not initial cell clues. Only the numbers in circles are considered given cell content (pivot cells)."
+    }
+  ]
+}

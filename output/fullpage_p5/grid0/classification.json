@@ -1,0 +1,49 @@
+{
+  "description": "This grid region contains a main Yajilin puzzle grid, specifically puzzle 9 from the WPF Puzzle Grand Prix 2024.",
+  "puzzles": [
+    {
+      "name": "9. Yajilin",
+      "type": "Yajilin",
+      "grid_bounds": [
+        0,
+        0,
+        9,
+        9
+      ],
+      "grid_size": [
+        10,
+        10
+      ],
+      "cells": {
+        "2,0": "grey_arrow:RIGHT:3",
+        "2,7": "grey_arrow:DOWN:2",
+        "3,1": "grey_arrow:RIGHT:3",
+        "3,8": "grey_arrow:DOWN:2",
+        "4,2": "grey_arrow:RIGHT:3",
+        "4,9": "grey_arrow:DOWN:2",
+        "5,5": "grey_arrow:LEFT:1",
+        "6,6": "grey_arrow:LEFT:1",
+        "7,7": "grey_arrow:LEFT:1",
+        "8,7": "grey_arrow:LEFT:1",
+        "9,1": "grey_arrow:LEFT:1",
+        "9,2": "grey_arrow:LEFT:1",
+        "9,3": "grey_arrow:LEFT:1"
+      },
+      "row_clues": {},
+      "col_clues": {},
+      "answer_row_numbers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "notes": "The numbers 0-9 above the grid are for answer purposes only, as per puzzle rules, indicating column numbers for the answer format."
+    }
+  ]
+}

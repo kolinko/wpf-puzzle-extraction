@@ -1,0 +1,31 @@
+Page: fullpage_p9
+Source: fullpage_p9.png
+
+============================================================
+17. Sudoku (Unmarked Thermo) [Sudoku (Unmarked Thermo)]
+Notes: The grey cells form thermometers. Numbers in a thermometer must be strictly increasing along its length. The direction of increase (which end is the 'bulb end') is not given, despite the visual representation of bulbs.
+Grid: 9x9
+
+      the the the   .   .   .   .   .   . 
+        . the the the   .  3    .   .   . 
+        .   . the the the   .  3    .   . 
+        .   .   . the the the   .  3    . 
+        .   .   .   . the the the   .   . 
+        .  6    .   .   . the the the   . 
+        .   .  6    .   .   . the the the 
+        .   .   .  6    .   .   .   .   . 
+        .   .   .   .   .   .   .   .   . 
+
+============================================================
+16b. Sudoku (Unmarked Thermo) [Sudoku (Unmarked Thermo)]
+Notes: Thermometer segments are present in many cells but are considered a constraint rather than explicit cell content according to the provided content codes. Cells containing only thermometer segments are classified as empty.
+Grid: 8x8
+
+       4   1    .   .  2    .   .   . 
+       3    .   .  2    .   .   .   . 
+        .   .  2    .   .   .   .   . 
+        .   .   .   .   .   .   .   . 
+        .   .   .   .   .   .   .   . 
+        .   .   .   .   .  6    .   . 
+        .   .   .   .  6    .   .  2  
+        .   .   .  6    .   .  1   5  

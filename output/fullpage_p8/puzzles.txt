@@ -1,0 +1,32 @@
+Page: fullpage_p8
+Source: fullpage_p8.png
+
+============================================================
+14. Ripple Effect [Ripple Effect]
+Notes: One number (3,5: 4) was manually added as it was present in the original image but missing from the composite image.
+Grid: 10x10
+
+        .   .   .   .  4    .   .   .   .   . 
+        .   .   .  4    .   .   .   .  1    . 
+        .   .  4    .   .   .   .  1    .  1  
+        .   .   .   .   .  4    .   .   .   . 
+        .   .  1    .   .   .   .   .   .   . 
+        .  1    .   .   .   .   .   .   .   . 
+       1    .   .   .   .   .   .   .   .   . 
+        .   .   .   .   .   .   .   .  5    . 
+        .   .   .   .   .   .   .  5    .   . 
+        .   .   .   .   .   .  5    .   .   . 
+
+============================================================
+14b. Ripple Effect [Ripple Effect]
+Notes: The grid has thick borders defining regions, which are crucial for Ripple Effect rules, but these borders are not explicitly encoded in the cell content.
+Grid: 8x8
+
+       3    .   .   .   .   .   .   . 
+        .  3    .   .   .   .   .   . 
+        .   .  3    .   .   .   .   . 
+        .   .   .   .  4    .   .   . 
+        .   .   .  4    .   .   .   . 
+        .   .  4    .   .  2    .   . 
+        .   .   .   .   .   .  2    . 
+        .   .   .   .   .   .   .  2  

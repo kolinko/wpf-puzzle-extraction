@@ -1,0 +1,37 @@
+{
+  "description": "This grid region contains a main puzzle grid for Yajilin puzzle 8.",
+  "puzzles": [
+    {
+      "name": "8. Yajilin",
+      "type": "Yajilin",
+      "grid_bounds": [
+        0,
+        0,
+        7,
+        7
+      ],
+      "grid_size": [
+        8,
+        8
+      ],
+      "cells": {
+        "0,3": "grey_arrow:RIGHT:1",
+        "1,4": "grey_arrow:RIGHT:1",
+        "2,3": "grey_arrow:RIGHT:1",
+        "4,4": "grey_arrow:RIGHT:0",
+        "4,5": "grey_arrow:RIGHT:0",
+        "5,0": "grey_arrow:UP:1",
+        "5,1": "grey_arrow:UP:1",
+        "5,2": "grey_arrow:UP:1",
+        "5,4": "grey_arrow:RIGHT:0",
+        "6,7": "grey_arrow:LEFT:1",
+        "7,6": "grey_arrow:LEFT:1",
+        "7,7": "grey_arrow:LEFT:1"
+      },
+      "row_clues": {},
+      "col_clues": {},
+      "answer_row_numbers": [],
+      "notes": ""
+    }
+  ]
+}

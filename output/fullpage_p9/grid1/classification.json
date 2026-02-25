@@ -1,0 +1,37 @@
+{
+  "description": "This grid region contains a main puzzle grid for problem 16b, which is a Sudoku (Unmarked Thermo) puzzle.",
+  "puzzles": [
+    {
+      "name": "16b. Sudoku (Unmarked Thermo)",
+      "type": "Sudoku (Unmarked Thermo)",
+      "grid_bounds": [
+        0,
+        0,
+        7,
+        7
+      ],
+      "grid_size": [
+        8,
+        8
+      ],
+      "cells": {
+        "0,0": "4",
+        "0,1": "1",
+        "0,4": "2",
+        "1,0": "3",
+        "1,3": "2",
+        "2,2": "2",
+        "5,5": "6",
+        "6,4": "6",
+        "6,7": "2",
+        "7,3": "6",
+        "7,6": "1",
+        "7,7": "5"
+      },
+      "row_clues": {},
+      "col_clues": {},
+      "answer_row_numbers": [],
+      "notes": "Thermometer segments are present in many cells but are considered a constraint rather than explicit cell content according to the provided content codes. Cells containing only thermometer segments are classified as empty."
+    }
+  ]
+}

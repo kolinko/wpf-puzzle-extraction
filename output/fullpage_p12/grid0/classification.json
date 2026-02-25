@@ -1,0 +1,40 @@
+{
+  "description": "A main puzzle grid for Pentominous.",
+  "puzzles": [
+    {
+      "name": "21. Pentominous",
+      "type": "Pentominous",
+      "grid_bounds": [
+        0,
+        0,
+        9,
+        9
+      ],
+      "grid_size": [
+        10,
+        10
+      ],
+      "cells": {
+        "0,3": "letter:N",
+        "1,4": "letter:N",
+        "2,5": "letter:N",
+        "3,3": "letter:X",
+        "3,7": "letter:Z",
+        "3,8": "letter:Z",
+        "3,9": "letter:Z",
+        "4,2": "letter:X",
+        "5,1": "letter:X",
+        "6,5": "letter:L",
+        "6,6": "letter:L",
+        "6,7": "letter:L",
+        "7,2": "letter:T",
+        "8,3": "letter:T",
+        "9,4": "letter:T"
+      },
+      "row_clues": {},
+      "col_clues": {},
+      "answer_row_numbers": [],
+      "notes": "Letters indicate the type of pentomino that must occupy that cell."
+    }
+  ]
+}

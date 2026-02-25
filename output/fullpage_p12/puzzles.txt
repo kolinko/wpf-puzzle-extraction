@@ -1,0 +1,18 @@
+Page: fullpage_p12
+Source: fullpage_p12.png
+
+============================================================
+21. Pentominous [Pentominous]
+Notes: Letters indicate the type of pentomino that must occupy that cell.
+Grid: 10x10
+
+        .   .   .  N    .   .   .   .   .   . 
+        .   .   .   .  N    .   .   .   .   . 
+        .   .   .   .   .  N    .   .   .   . 
+        .   .   .  X    .   .   .  Z   Z   Z  
+        .   .  X    .   .   .   .   .   .   . 
+        .  X    .   .   .   .   .   .   .   . 
+        .   .   .   .   .  L   L   L    .   . 
+        .   .  T    .   .   .   .   .   .   . 
+        .   .   .  T    .   .   .   .   .   . 
+        .   .   .   .  T    .   .   .   .   . 

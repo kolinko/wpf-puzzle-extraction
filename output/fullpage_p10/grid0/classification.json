@@ -1,0 +1,42 @@
+{
+  "description": "A main puzzle grid",
+  "puzzles": [
+    {
+      "name": "18. Compass",
+      "type": "Compass",
+      "grid_bounds": [
+        0,
+        0,
+        9,
+        9
+      ],
+      "grid_size": [
+        10,
+        10
+      ],
+      "cells": {
+        "1,4": "diamond:2,0,0,0",
+        "1,7": "diamond:2,2,2,3",
+        "3,2": "diamond:3,0,0,0",
+        "3,5": "diamond:3,0,0,0",
+        "3,8": "diamond:3,0,0,0",
+        "5,2": "diamond:3,0,0,0",
+        "5,5": "diamond:3,0,0,0",
+        "5,8": "diamond:3,0,0,0",
+        "6,2": "diamond:3,1,0,0",
+        "6,5": "diamond:3,1,0,0",
+        "6,8": "diamond:3,1,0,0",
+        "7,2": "diamond:3,1,0,0",
+        "7,5": "diamond:3,1,0,0",
+        "7,8": "diamond:3,1,0,0",
+        "8,2": "diamond:3,1,0,0",
+        "8,5": "diamond:3,1,0,0",
+        "8,8": "diamond:3,1,0,0"
+      },
+      "row_clues": {},
+      "col_clues": {},
+      "answer_row_numbers": [],
+      "notes": []
+    }
+  ]
+}

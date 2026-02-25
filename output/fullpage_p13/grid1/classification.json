@@ -1,0 +1,40 @@
+{
+  "description": "A main puzzle grid for Sashigane.",
+  "puzzles": [
+    {
+      "name": "22. Sashigane",
+      "type": "Sashigane",
+      "grid_bounds": [
+        0,
+        0,
+        9,
+        9
+      ],
+      "grid_size": [
+        10,
+        10
+      ],
+      "cells": {
+        "0,3": "pivot:6",
+        "1,4": "pivot:6",
+        "2,5": "pivot:6",
+        "2,8": "end:right",
+        "3,7": "end:right",
+        "4,2": "end:left",
+        "4,6": "end:right",
+        "5,1": "end:left",
+        "5,8": "pivot:4",
+        "6,0": "end:left",
+        "6,4": "end:right",
+        "6,7": "pivot:4",
+        "7,3": "end:right",
+        "7,6": "pivot:4",
+        "8,2": "end:left"
+      },
+      "row_clues": {},
+      "col_clues": {},
+      "answer_row_numbers": [],
+      "notes": ""
+    }
+  ]
+}

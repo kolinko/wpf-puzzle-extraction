@@ -1,0 +1,61 @@
+{
+  "description": "Main puzzle grid",
+  "puzzles": [
+    {
+      "name": "20. Fillomino (Galaxies)",
+      "type": "Fillomino",
+      "grid_bounds": [
+        0,
+        0,
+        9,
+        9
+      ],
+      "grid_size": [
+        10,
+        10
+      ],
+      "cells": {
+        "0,3": "1",
+        "0,7": "4",
+        "0,8": "4",
+        "1,5": "3",
+        "1,9": "4",
+        "2,0": "1",
+        "2,6": "3",
+        "2,7": "3",
+        "3,4": "14",
+        "3,5": "dot",
+        "3,9": "11",
+        "4,0": "dot",
+        "4,3": "14",
+        "4,4": "14",
+        "4,7": "11",
+        "4,8": "11",
+        "5,2": "dot",
+        "5,3": "dot",
+        "6,1": "2",
+        "6,4": "9",
+        "6,5": "9",
+        "6,6": "9",
+        "6,8": "7",
+        "6,9": "7",
+        "7,0": "dot",
+        "7,2": "2",
+        "7,9": "7",
+        "8,1": "dot",
+        "8,4": "6",
+        "8,6": "dot",
+        "8,7": "5",
+        "9,2": "6",
+        "9,3": "6",
+        "9,4": "dot",
+        "9,6": "5",
+        "9,8": "5"
+      },
+      "row_clues": {},
+      "col_clues": {},
+      "answer_row_numbers": [],
+      "notes": "The dots in the grid indicate cells where the area of the polyomino should be entered as the answer, reading from left to right. The circles in row 10 of the composite image are for answer input, not part of the puzzle grid itself."
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "description": "A main puzzle grid",
+  "puzzles": [
+    {
+      "name": "18-19. Compass",
+      "type": "Compass",
+      "grid_bounds": [
+        0,
+        0,
+        8,
+        8
+      ],
+      "grid_size": [
+        9,
+        9
+      ],
+      "cells": {
+        "1,1": "diamond:2,-,0,A",
+        "1,4": "diamond:2,-,0,B",
+        "1,6": "diamond:2,-,0,C",
+        "1,7": "diamond:2,-,0,D",
+        "2,2": "diamond:2,-,0,E",
+        "3,3": "diamond:2,-,0,F",
+        "3,8": "diamond:3,-,5,G",
+        "4,7": "diamond:5,-,3,H",
+        "5,1": "diamond:3,-,0,J",
+        "5,5": "diamond:5,-,0,K",
+        "6,2": "diamond:3,-,0,L",
+        "6,8": "diamond:6,-,0,M",
+        "7,1": "diamond:3,-,0,N",
+        "7,8": "diamond:6,-,0,P",
+        "8,8": "diamond:6,-,0,Q"
+      },
+      "row_clues": {},
+      "col_clues": {},
+      "answer_row_numbers": [
+        1,
+        4
+      ],
+      "notes": "The letters A-Q are region labels, part of the clue in the west position of the diamond."
+    }
+  ]
+}
